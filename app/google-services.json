@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046415129658",
+    "project_id": "student-records-b233e",
+    "storage_bucket": "student-records-b233e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046415129658:android:d2fbdcd72bb0ba3dba0903",
+        "android_client_info": {
+          "package_name": "com.example.studentrecords"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVNdPGRFfX0jrFyOaffMfaCK_sQI9LP7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
